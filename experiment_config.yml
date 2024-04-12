@@ -1,0 +1,22 @@
+template_file_name: "mtdoctor_template.txt"
+query_file_name: "mtdoctor"
+knowledge_base_dir: "knowledge_base"
+log_dir: "logs"
+models:
+  - "llama2:7b"
+  - "llama2:13b"
+  - "llama2:70b"
+  - "mixtral"
+rag_collection_name: "new_collection" # String|leave empty
+quantization:
+  - "pq"
+  - "scalar"
+  - "no"
+chunk_size: 
+  - 500
+  - 1000
+  - 2000
+top_k: 
+  - 2
+  - 5
+  - 10
