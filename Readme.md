@@ -40,3 +40,4 @@ Modify the `experiment_config.yml` file to set up your experiments, including sp
 
 1. **Query Input Function**: Implement the `read_in_query` function in `evaluation.py`. If needed, you can create a new file and import it. The format of the return value is annotated in `evaluation.py`.
 2. **Running Experiments**: Execute all experiments within the `benchmark_llms` directory for consistency.
+3. **Demo**: The repo provides a demo data in queries and templates (thanks Qiming). You can run `evaluation.py` after finishing configuration.
