@@ -15,7 +15,7 @@ This guide provides detailed instructions on setting up and running experiments 
    ```
    cd benchmarking_llms
    ```
-3. Run the setup script:
+3. Run the setup script with sudo:
    ```
    ./configuration.sh
    ```
