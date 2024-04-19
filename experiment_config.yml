@@ -7,6 +7,8 @@ models:
   - "llama2:13b"
   - "llama2:70b"
   - "mixtral"
+  - "llama3:8b"
+  - "llama3:70b"
 rag_collection_name: "new_collection" # String|leave empty
 quantization:
   - "pq"
