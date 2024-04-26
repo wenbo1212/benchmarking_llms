@@ -1,5 +1,5 @@
-pip3 install langchain
-pip3 install langchain_community
+pip3 install langchain==0.1.14
+pip3 install langchain_community==0.0.31
 pip3 install --upgrade qdrant-client
 pip3 install langchainhub
 pip3 install loguru
